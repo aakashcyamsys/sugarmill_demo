@@ -15,4 +15,4 @@ Open the local URL printed by Vite. The demo runs without a backend and uses sim
 
 Run `npm run dev` with the separate mill backend listening on port 8000. Run `npm run build` to generate the frontend in `dist/`.
 
-See [DEMO.md](DEMO.md) for the camera setup. Private mill footage and generated HTML files stay outside Git.
+The demo includes compressed, muted camera clips and alert images. Original recordings and generated HTML files stay outside Git. See [DEMO.md](DEMO.md) for playback details.

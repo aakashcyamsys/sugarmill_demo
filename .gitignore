@@ -4,9 +4,15 @@ dist/
 Sugar-Mill-Solution.html
 *.log
 
-# Local camera recordings and extracted frames
-/demo-media/
+# Keep raw footage local. Track only the clips and stills used in the demo.
 *.mp4
+/demo-media/*
+!/demo-media/C[13589].mp4
+!/demo-media/C1-38.webp
+!/demo-media/C3-55.webp
+!/demo-media/C8-10.webp
+!/demo-media/C8-33.webp
+!/demo-media/C9-33.webp
 
 # Environment and local settings
 .env

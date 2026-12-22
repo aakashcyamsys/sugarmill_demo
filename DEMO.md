@@ -6,13 +6,13 @@ Build the dashboard with `npm run build`. The dashboard uses its existing authen
 
 ## Offline preview
 
-Open `Sugar-Mill-Solution.html` directly in a browser to start on **Overview → Today**. Open **Count Log** to see daily bag counts for the last seven operating days, split by shift. Choose production or any of the 11 cameras and compare today with a previous day. Each operating day starts at 6 AM IST. The demo starts at zero on every page load and adds one simulated bag per second. A bag reaches the C5 merge after two seconds and a godown after five seconds. C9 stays at zero for all seven days because the Route B clip shows an empty belt. Switching tabs keeps the count running. Refreshing resets the current session and leaves the six completed days intact.
+Run `npm run standalone` and open `Sugar-Mill-Solution.html` directly in a browser to start on **Overview → Today**. Open **Count Log** to see daily bag counts for the last seven operating days, split by shift. Choose production or any of the 11 cameras and compare today with a previous day. Each operating day starts at 6 AM IST. The demo starts at zero on every page load and adds one simulated bag per second. A bag reaches the C5 merge after two seconds and a godown after five seconds. C9 stays at zero for all seven days because the Route B clip shows an empty belt. Switching tabs keeps the count running. Refreshing resets the current session and leaves the six completed days intact.
 
 Choose **Last 7 days** to include the six completed days. The counts in the plant flow, godowns, reconciliation and hourly event history come from the same sample data. The file runs without a server. Live camera feeds and PDF reports require the connected dashboard. Rebuild this file with `npm run standalone` after source changes.
 
-## Optional local recordings and replay
+## Camera recordings and replay
 
-The public source includes four generated alert images. Without the private files listed in `demo-assets.mjs`, the demo uses those images and leaves the camera previews empty. To enable replay locally, place the complete set of MP4 and WebP files in `demo-media/` before starting the demo or building the standalone file.
+The repository includes five compressed clips and five alert stills in `demo-media/`. If any files listed in `demo-assets.mjs` are missing, the demo uses four generated alert images and leaves the camera previews empty.
 
 Open **Live Cameras → Clips** in the offline file or use `npm run demo` for a local preview. The full-length recordings use muted H.264 copies in `demo-media/`. C8 and C10 share a video because the supplied files are identical. Camera IDs without recordings remain available under **All**. The standalone HTML contains the footage, so share it only with people who should see those recordings.
 
