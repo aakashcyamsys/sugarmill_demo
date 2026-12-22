@@ -1,0 +1,18 @@
+# Sugar Mill Solution
+
+A React dashboard for bag counts, conveyor checkpoints, godown receipts and safety alerts.
+
+## Run the demo
+
+```sh
+npm ci
+npm run demo
+```
+
+Open the local URL printed by Vite. The demo runs without a backend and uses simulated counts and sample alerts. Run `npm run standalone` to generate a self-contained HTML file.
+
+## Connected dashboard
+
+Run `npm run dev` with the separate mill backend listening on port 8000. Run `npm run build` to generate the frontend in `dist/`.
+
+See [DEMO.md](DEMO.md) for the camera setup. Private mill footage and generated HTML files stay outside Git.

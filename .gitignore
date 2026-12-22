@@ -1,0 +1,16 @@
+# Installed dependencies and generated output
+node_modules/
+dist/
+Sugar-Mill-Solution.html
+*.log
+
+# Local camera recordings and extracted frames
+/demo-media/
+*.mp4
+
+# Environment and local settings
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
